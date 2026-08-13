@@ -22,7 +22,7 @@ The dataset covers three years of orders (2023–2025) across four regions, thre
 
 ## Tools Used
 
-Excel (pivot-style summary tables built with SUMIFS/COUNTIFS formulas, conditional formatting, native charts), with the underlying dataset generated and structured in Python.
+Excel (pivot-style summary tables built with SUMIFS/COUNTIFS formulas, conditional formatting, native charts)
 
 ## Files
 
